@@ -21,8 +21,9 @@ An example of usage of nodes and creating procedural shapes.
 An example about magic texture.
 
 ## Create Your First Blender Nodes Shader Graph
-First select a folder for locate your shader graph, create it with `Right Click > Create > Shader Graph` and open it.  
-In the shader graph window, open create node menu and type `Noise Texture` and add it.  
-Open create node menu again and type `Texture Coordinate` (or write only `Coordinate` for access faster) and add it.  
-Now connect `Texture Coordinate Object Output` to `Noise Texture Vector Input` and connect `Noise Texture Color Output` to `Fragment Base Color Input`.  
+1. First select a folder for locate your shader graph, create it with `Right Click > Create > Shader Graph` and open it.  
+2. In the shader graph window, open create node menu and type `Noise Texture` and add it.  
+3. Open create node menu again and type `Texture Coordinate` (or write only `Coordinate` for access faster) and add it.  
+4. Now connect `Texture Coordinate Object Output` to `Noise Texture Vector Input` and connect `Noise Texture Color Output` to `Fragment Base Color Input`.   
+
 Here is result:  
