@@ -30,3 +30,20 @@ An example about magic texture.
 Here is result:  
 
 # Nodes and Explanations
+You can find all nodes and explanations here:
+## Color
+[Get more information of usage of nodes.](https://docs.blender.org/manual/en/latest/render/shader_nodes/color/index.html)
+### BrightContrast
+#### Inputs
+> **Color:** Standard color in.  
+**Brightness:** Sets brightness of color. Positive numbers gives more bright and negative numbers gives more darken.  
+**Contrast:** Makes bright areas brighter and keep dark ares dark.
+#### Outputs
+> **Color:** Standard color out.
+***
+### Gamma
+#### Inputs
+> **Color:** Standard color in.  
+**Gamma:** Set gamma.
+#### Outputs
+> **Color:** Standard color out.
