@@ -1,0 +1,19 @@
+# Blender Nodes for Unity
+Blender Nodes for Unity adds general nodes from Blender to Unity Shader Graph like textures, converters. There can be little difference like the generated texture coordinate. But I hope this documentation helps out a little bit.
+
+# Getting Started
+## Compability
+You will need Unity version 2021.2 and above.  
+Example assets made in URP but all subgraph should work HDRP and Built-In versions too.  
+Some of subgraphs uses dropdown menu from Shader Graph 12. So be sure you downloaded Shader Graph version 12.
+## Installation
+Open `Window > Pacakge Manager` and search `Blender Nodes for Unity` in `My Assets`.  
+Then import it.
+## Example Assets
+For example scenes go `Assets > Blender Nodes > Examples` then open an example folder. Also you can find more information in every Example Scene's Shader Graph.
+### 4D Noise
+An example of Noise Texture Node in 4D mode.
+### Blender Procedural Node
+An example of usage of nodes and creating procedural shapes.
+### Magic Texture Example
+An example about magic texture.
