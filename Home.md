@@ -32,8 +32,8 @@ Here is result:
 # Nodes and Explanations
 You can find all nodes and explanations here:
 ## Color
-[Get more information of usage of nodes.](https://docs.blender.org/manual/en/latest/render/shader_nodes/color/index.html)
-### BrightContrast
+To get more information of usage of nodes, click to headers.
+### [BrightContrast](https://docs.blender.org/manual/en/latest/compositing/types/color/bright_contrast.html)
 **Inputs**  
 > **Color:** Standard color in.  
 **Brightness:** Sets brightness of color. Positive numbers gives more bright and negative numbers gives more darken.  
@@ -44,10 +44,23 @@ You can find all nodes and explanations here:
 
 ***
 
-### Gamma
+### [Gamma](https://docs.blender.org/manual/en/latest/render/shader_nodes/color/gamma.html)
 **Inputs**  
 > **Color:** Standard color in.  
 **Gamma:** Set gamma.
 
 **Outputs**  
 > **Color:** Standard color out.
+
+***
+
+### [Hue Saturation Value](https://docs.blender.org/manual/en/latest/compositing/types/color/hue_saturation.html)
+**Inputs**  
+> **Color:** Standard color in.  
+**Hue:** Shifts hue like in HSV hue rotation.  
+**Saturation:** Sets grayscale or colored image.  
+**Value:** Sets grayscale or colored image.  
+**Fac:** Sets grayscale or colored image.  
+
+**Outputs**  
+> **Color:** Standard color out.  
