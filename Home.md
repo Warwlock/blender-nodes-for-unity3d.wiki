@@ -34,16 +34,20 @@ You can find all nodes and explanations here:
 ## Color
 [Get more information of usage of nodes.](https://docs.blender.org/manual/en/latest/render/shader_nodes/color/index.html)
 ### BrightContrast
-#### Inputs
+**Inputs**  
 > **Color:** Standard color in.  
 **Brightness:** Sets brightness of color. Positive numbers gives more bright and negative numbers gives more darken.  
-**Contrast:** Makes bright areas brighter and keep dark ares dark.
-#### Outputs
+**Contrast:** Makes bright areas brighter and keep dark ares dark.  
+
+**Outputs**  
 > **Color:** Standard color out.
+
 ***
+
 ### Gamma
-#### Inputs
+**Inputs**  
 > **Color:** Standard color in.  
 **Gamma:** Set gamma.
-#### Outputs
+
+**Outputs**  
 > **Color:** Standard color out.
