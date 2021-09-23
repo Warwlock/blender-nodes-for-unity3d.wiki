@@ -13,6 +13,10 @@ Open `Window > Pacakge Manager` and search `Blender Nodes for Unity` in `My Asse
 Then import it.
 
 ## Example Assets
+### All Blender Nodes
+To see All Blender Nodes Shader Graph open `Assets > Blender Nodes > All Blender Nodes`. You can find all nodes grouped one by one.
+
+### Example Scenes
 For example scenes go `Assets > Blender Nodes > Examples` then open an example folder. Also you can find more information in every Example Scene's Shader Graph.
 #### 4D Noise
 An example of Noise Texture Node in 4D mode.
