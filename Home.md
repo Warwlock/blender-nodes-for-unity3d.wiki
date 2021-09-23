@@ -30,9 +30,8 @@ An example about magic texture.
 Here is result:  
 
 # Nodes and Explanations
-You can find all nodes and explanations here:
+You can find all nodes and explanations here. To get more information of usage the nodes, click to headers.
 ## Color
-To get more information of usage of nodes, click to headers.
 ### [BrightContrast](https://docs.blender.org/manual/en/latest/compositing/types/color/bright_contrast.html)
 **Inputs**  
 > **Color:** Standard color in.  
@@ -59,8 +58,31 @@ To get more information of usage of nodes, click to headers.
 > **Color:** Standard color in.  
 **Hue:** Shifts hue like in HSV hue rotation.  
 **Saturation:** Sets grayscale or colored image.  
-**Value:** Sets grayscale or colored image.  
-**Fac:** Sets grayscale or colored image.  
+**Value:** Controls overall brightness.  
+**Factor:** Controls the amount of effect.  
+
+**Outputs**  
+> **Color:** Standard color out.  
+
+***
+
+### [Invert](https://docs.blender.org/manual/en/latest/compositing/types/color/invert.html)
+**Inputs**  
+> **Color:** Standard color in.  
+**Factor:** Controls the amount of effect.  
+
+**Outputs**  
+> **Color:** Standard color out.  
+
+***
+
+### [MixRGB](https://docs.blender.org/manual/en/latest/compositing/types/color/mix.html)
+**Inputs**  
+> **Clamp:** Limits output between 1 and 0.  
+**Factor:** Controls the amount of effect.  
+**Color 1:** Standard color in for background.  
+**Color 1:** Standard color in for foreground.  
+**Blending Mode:** The Blend modes can be selected from select menu.  
 
 **Outputs**  
 > **Color:** Standard color out.  
