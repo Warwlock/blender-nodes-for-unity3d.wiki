@@ -1,7 +1,7 @@
 # Blender Nodes for Unity
 Blender Nodes for Unity adds general nodes from Blender to Unity Shader Graph like textures, converters. There can be little difference like the generated texture coordinate. But I hope this documentation helps out a little bit.
 
-If you examine subgraphs, you can see some of them contains HLSL code. All of HLSL codes converted from GLSL so if you see a problem with conversion you can write it.
+If you examine subgraphs, you can see some of them contains HLSL code. All of HLSL codes converted from GLSL so if you see a problem with conversion you can mention it.
 # Getting Started
 ## Compability
 You will need Unity version 2021.2 and above.  
@@ -35,6 +35,19 @@ Here is result:
 
 # Nodes and Explanations
 You can find all nodes and explanations here. To get more information of usage the nodes, click to headers.
+## Input
+### [Geometry](https://docs.blender.org/manual/en/latest/render/shader_nodes/input/geometry.html)
+Only general outputs included. Can be different from Blender's original Geometry Node.  
+
+**Inputs**  
+No input.  
+
+**Outputs**  
+> **Position:** Position of object in world space.  
+**Normal:** Normal vector of object in world space.  
+**Tangent:** Tangent vector of object in world space.  
+**Back Facing:** 1.0 if the face is being viewed from the back side, 0.0 for the front side.  
+
 ## Color
 ### [BrightContrast](https://docs.blender.org/manual/en/latest/compositing/types/color/bright_contrast.html)
 **Inputs**  
