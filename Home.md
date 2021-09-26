@@ -25,6 +25,16 @@ An example of usage of nodes and creating procedural shapes.
 #### Magic Texture Example
 An example about magic texture.
 
+## Using Special Nodes
+### Generated Texture Coordinates
+Create two new Vector3 properties, and rename one of them to `FirstPoint` other one to `LastPoint`. Apply material to object. And add component from `Assets > Blender Nodes > SpecialNodeEditor`.   
+
+### Random Object Info
+Create a new Vector2 property and rename it to `RandomVector`. Apply material to object. And add component from `Assets > Blender Nodes > SpecialNodeEditor`.  
+
+### Special Nodes Example Scene
+Open scene from `Assets > Blender Nodes > Examples > Special Nodes Example`. And test it yourself.
+
 ## Create Your First Blender Nodes Shader Graph
 1. First select a folder for locate your shader graph, create it with `Right Click > Create > Shader Graph` and open it.  
 2. In the shader graph window, open create node menu and type `Noise Texture` and add it.  
@@ -54,7 +64,7 @@ No input.
 > **Color:** Standard color in.  
 **Brightness:** Sets brightness of color. Positive numbers gives more bright and negative numbers gives more darken.  
 **Contrast:** Makes bright areas brighter and keep dark ares dark.  
-
+474
 **Outputs**  
 > **Color:** Standard color out.
 
