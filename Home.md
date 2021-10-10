@@ -24,6 +24,8 @@ An example of Noise Texture Node in 4D mode.
 An example of usage of nodes and creating procedural shapes.
 #### Magic Texture Example
 An example about magic texture.
+#### Special Nodes Example Scene
+About Special Nodes, like Generated Texture etc.. See Using Special Nodes for more info.  
 
 ## Using Special Nodes
 ### Generated Texture Coordinates
@@ -64,7 +66,7 @@ No input.
 > **Color:** Standard color in.  
 **Brightness:** Sets brightness of color. Positive numbers gives more bright and negative numbers gives more darken.  
 **Contrast:** Makes bright areas brighter and keep dark ares dark.  
-474
+
 **Outputs**  
 > **Color:** Standard color out.
 
