@@ -1,7 +1,6 @@
 # Blender Nodes for Unity
 Blender Nodes for Unity adds general nodes from Blender to Unity Shader Graph like textures, converters. There can be little difference like the generated texture coordinate. But I hope this documentation helps out a little bit.
 
-If you examine subgraphs, you can see some of them contains HLSL code. All of HLSL codes converted from GLSL so if you see a problem with conversion you can mention it.
 Getting Started
 -----------
 ## Compability
